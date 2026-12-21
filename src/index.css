@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-deep: #050b14;
+  --bg-surface: #0a1424;
+  --bg-card: #0e1a2f;
+  --bg-card-elevated: #13233e;
+  --border-subtle: rgba(56, 130, 246, 0.16);
+  --border-strong: rgba(59, 130, 246, 0.42);
+  --accent-cobalt: #2563eb;
+  --accent-electric: #38bdf8;
+  --accent-gold: #f59e0b;
+}
+
+html,
+body {
+  background-color: var(--bg-deep);
+  color: #e6eefc;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+/* Subtle steel-plate gym backdrop with blue ambient glow */
+.gym-backdrop {
+  background-color: #050b14;
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(37, 99, 235, 0.22), transparent 65%),
+    radial-gradient(ellipse 50% 35% at 100% 30%, rgba(14, 165, 233, 0.1), transparent 60%),
+    linear-gradient(to right, rgba(59, 130, 246, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.015em;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.iron-card {
+  background: linear-gradient(165deg, rgba(16, 30, 54, 0.94) 0%, rgba(9, 19, 35, 0.96) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.18);
+  box-shadow:
+    0 12px 32px -12px rgba(2, 6, 16, 0.75),
+    inset 0 1px 0 0 rgba(147, 197, 253, 0.08);
+}
+
+.iron-card-accent {
+  background: linear-gradient(155deg, rgba(20, 42, 78, 0.95) 0%, rgba(10, 22, 42, 0.98) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  box-shadow:
+    0 16px 40px -14px rgba(37, 99, 235, 0.28),
+    inset 0 1px 0 0 rgba(186, 230, 253, 0.14);
+}
+
+.pr-glow-card {
+  background: linear-gradient(155deg, rgba(25, 48, 86, 0.96) 0%, rgba(12, 24, 46, 0.98) 65%, rgba(69, 43, 12, 0.32) 100%);
+  border: 1px solid rgba(251, 191, 36, 0.32);
+  box-shadow:
+    0 12px 30px -14px rgba(245, 158, 11, 0.2),
+    inset 0 1px 0 0 rgba(253, 230, 138, 0.12);
+}
+
+/* Custom sleek blue scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060d18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3a66;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2563eb;
+}
+
+/* Hide default number input spinners cleanly */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 0.35;
+}
+
+@keyframes pulse-once {
+  0% {
+    transform: scale(0.96);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-pop {
+  animation: pulse-once 0.28s ease-out;
+}
