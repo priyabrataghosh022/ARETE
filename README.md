@@ -1,6 +1,6 @@
 # ARETE
 
-**ARETE** is a dark blue, gym-themed React + TypeScript fitness tracker for logging strength training, running, and daily body weight — all stored locally with JSON backup/restore.
+**ARETE** is a gym-themed React + TypeScript fitness tracker for logging strength training, running, and daily body weight — all stored locally with JSON backup/restore.
 
 ## Features
 
